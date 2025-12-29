@@ -1,0 +1,7 @@
+{
+  "name": "IndicFlow: Startup Funding Intelligence",
+  "description": "A multilingual RAG-based platform designed for Indian founders to access real-time funding data, investor insights, and policy information in Indic languages.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
